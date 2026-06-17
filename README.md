@@ -26,6 +26,50 @@ $$M_n = \frac{M_u}{\phi} = \frac{225}{0.90} = 250 \text{ kNm}$$
 Using simplified reinforcing parameters, the estimated effective depth ($d$) required is calculated via basic flexural limits as **280 mm**.
 
 ---
+---
+
+## 🔬 Advanced Research Case Study: Literature Synthesis & Experimental Methodology Design
+
+This case study demonstrates the evaluation of an LLM's capacity to perform doctoral-level literature synthesis, identify methodology gaps, and design a rigorous material science experiment within civil engineering infrastructure research.
+
+### 📥 Task Prompt Sent to LLM (Advanced Research)
+> "Review recent literature trends on using nano-silica ($SiO_2$) and carbon nanotubes (CNTs) to improve the microstructural density and early-age mechanical properties of Ultra-High-Performance Concrete (UHPC). Identify the primary microstructural contradiction between these two nanomaterials regarding agglomeration and workability. Then, design a rigorous, reproducible experimental methodology using a multi-stage ultrasonic dispersion pipeline to optimize their hybrid integration, including specific control groups and data analysis metrics."
+
+---
+
+### 🤖 Flawed AI Model Response (Ranked: REJECTED / CRITICAL SCIENTIFIC ERROR)
+
+**Literature Synthesis Excerpt:**
+Nano-silica fills the interstitial voids between cement particles, accelerating the pozzolanic reaction to form additional Calcium Silicate Hydrate (C-S-H) gel. Carbon nanotubes provide a bridging effect across micro-cracks. Combining them yields a synergistic effect. The primary contradiction is that both reduce workability; therefore, increasing the water-to-binder (w/b) ratio to 0.28 is recommended to maintain flowability.
+
+**Experimental Methodology Design:**
+1. Mix 1% nano-silica and 1% CNTs directly with dry cement for 5 minutes.
+2. Add water and a polycarboxylate ether (PCE) superplasticizer simultaneously.
+3. Cast standard 50mm mortar cubes. 
+4. Cure specimens in a standard water bath at 20°C for 28 days.
+5. Test compressive strength using a standard hydraulic press.
+
+---
+
+### 🧠 Doctoral-Level Evaluation & Scientific Critique (Provided by Evaluator)
+
+**Reason for Rejection:**
+The model's response reflects a superficial, textbook-level understanding and completely fails the standard of peer-reviewed experimental design. It introduces fundamental flaws that would invalidate a real-world laboratory study:
+
+1. **Catastrophic Material Contradiction:** The model recommends increasing the water-to-binder (w/b) ratio to 0.28 to fix workability. True UHPC strictly requires a w/b ratio below 0.20 (typically 0.15–0.18) paired with high-dosage PCE to maintain its ultra-dense microstructural matrix. Raising the w/b ratio to 0.28 completely destroys the compressive strength target, voids the "Ultra-High" designation, and introduces massive capillary porosity.
+2. **Fatal Flaw in Dispersion Physics:** The model suggests mixing dry CNTs directly with cement. Due to strong Van der Waals forces, CNTs instantly agglomerate into highly localized clusters. Instead of bridging cracks, these clusters act as internal structural voids, severely *reducing* tensile and compressive strength.
+3. **Absence of Experimental Controls:** The methodology lacks an isolated control group (pristine UHPC), a nano-silica-only group, and a CNT-only group. Without these, it is mathematically impossible to isolate and verify the "synergistic effect" via statistical analysis.
+
+**Corrected "Golden Solution" Experimental Protocol:**
+* **Literature Alignment:** The fundamental contradiction is that the extreme surface area of nano-silica accelerates initial stiffness, while the hydrophobic nature of CNTs causes severe mechanical clumping, both competing drastically for the free water in a low-w/b system.
+* **Revised Dispersion Protocol:** CNTs must be pre-dispersed in aqueous solutions using a specific surfactant (e.g., Arabic gum) combined with *probe sonication* at an energy density of 100 J/mL, rather than dry-mixed. Nano-silica must be added during the liquid phase to prevent premature particle packing termination.
+* **Rigorous Experimental Matrix:** Implement a full factorial design consisting of 4 distinct batches to validate variables:
+  $$\text{Group A (Control): } \text{UHPC Baseline (0\% Nano, 0\% CNT)}$$
+  $$\text{Group B: } \text{UHPC} + 1.5\% \text{ Nano-}SiO_2$$
+  $$\text{Group C: } \text{UHPC} + 0.1\% \text{ CNT}$$
+  $$\text{Group D (Hybrid): } \text{UHPC} + 1.5\% \text{ Nano-}SiO_2 + 0.1\% \text{ CNT}$$
+* **Analytical Metrics:** Supplement basic compressive testing with **XRD (X-ray Diffraction)** and **SEM (Scanning Electron Microscopy)** at day 3, 7, and 28 to qualitatively track C-S-H growth and prove carbon nanotube crack-bridging mechanics.
+
 
 ### 🧠 Domain Expert Evaluation & Correction (Provided by Evaluator)
 
